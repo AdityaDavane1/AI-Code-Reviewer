@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Code Reviewer</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #0f0f0f;
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            width: 100%;
+            max-width: 700px;
+            padding: 40px;
+            text-align: center;
+        }
+        .emoji { font-size: 60px; margin-bottom: 20px; }
+        h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(90deg, #6366f1, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+        p { color: #888; margin-bottom: 30px; }
+        textarea {
+            width: 100%;
+            height: 250px;
+            padding: 16px;
+            border-radius: 12px;
+            border: 1px solid #333;
+            background: #1a1a1a;
+            color: #fff;
+            font-size: 0.95rem;
+            font-family: monospace;
+            outline: none;
+            resize: vertical;
+            margin-bottom: 16px;
+        }
+        textarea:focus { border-color: #6366f1; }
+        button {
+            width: 100%;
+            padding: 16px;
+            border-radius: 12px;
+            border: none;
+            background: linear-gradient(90deg, #6366f1, #a855f7);
+            color: white;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+        button:hover { opacity: 0.85; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="emoji">🔍</div>
+        <h1>AI Code Reviewer</h1>
+        <p>Paste your code — AI agents will find bugs and review it!</p>
+        <form action="/review" method="POST">
+            <textarea name="code" placeholder="Paste your code here..."></textarea>
+            <button type="submit">🚀 Review Code</button>
+        </form>
+    </div>
+</body>
+</html>
