@@ -11,7 +11,7 @@ llm = ChatGroq(
     model="llama-3.3-70b-versatile"
 )
 
-# Node 1 - Code padh aur bugs dhundho
+
 def read_and_analyze_node(state: CodeReviewState):
     print("🔍 Analyzing code...")
     result = llm.invoke(f"""Analyze this code and list bugs ONLY in this format:
@@ -23,7 +23,7 @@ Code:
     state["iterations"] = state.get("iterations", 0) + 1
     return state
 
-# Node 2 - Bugs fix karo
+
 def fix_bugs_node(state: CodeReviewState):
     print("Fixing bugs...")
     result = llm.invoke(f"""Fix these bugs and return ONLY the corrected code, no explanation:
